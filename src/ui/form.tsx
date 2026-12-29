@@ -36,6 +36,8 @@ export function ActionForm({ action, onDone, isDoneInside, children, ...props }:
 
   useEffect(() => {
     if (state.errors) form.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
+    // Said at the top of the form, which may be out of sight.
+    if (state.problem) form.current?.firstElementChild?.scrollIntoView?.({ block: 'nearest' });
     if (state.done) {
       if (!isDoneInside) toast(t(state.done));
       done.current?.();
