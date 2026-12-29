@@ -2,7 +2,7 @@
 
 A job board that says the salary first: a ruler of pay to drag, jobs that open with the number, and a desk for whoever is hiring.
 
-**Live:** https://LIVE
+**Live:** https://openings-sand.vercel.app
 
 ## What it does
 
