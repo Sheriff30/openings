@@ -1,0 +1,60 @@
+@import '@fontsource-variable/figtree';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
+@import '@fontsource-variable/spline-sans-mono';
+@import '@fontsource/archivo-black/400.css';
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@import './palette.css';
+@import './tokens.css';
+@import './accent.css';
+@import './theme.css';
+@import './utilities.css';
+@import './motion.css';
+@import './board.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-brand-sans: 'Figtree Variable';
+  --font-brand-arabic: 'IBM Plex Sans Arabic';
+  --font-brand-mono: 'Spline Sans Mono Variable';
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-fg;
+  }
+
+  [dir='rtl'] body {
+    line-height: 1.7;
+  }
+}
+
+@theme inline {
+  --font-display: 'Archivo Black', var(--font-brand-arabic), system-ui, sans-serif;
+}
+
+@theme inline {
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.5rem;
+
+  /* The landing page's own sizes. */
+  --text-5xl: 3.25rem;
+  --text-5xl--line-height: 1.05;
+  --text-6xl: 4rem;
+  --text-6xl--line-height: 1.02;
+  --text-7xl: 5rem;
+  --text-7xl--line-height: 0.98;
+}
+
+/* The display face has one weight; the Arabic one has more, and headings need them. */
+[dir='rtl'] .font-display {
+  font-weight: 700;
+  font-synthesis: none;
+}

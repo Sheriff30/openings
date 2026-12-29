@@ -1,0 +1,211 @@
+{
+  "site": {
+    "name": "Openings",
+    "description": "A job board that says the salary first. No number, no listing.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "applications": "My applications",
+    "hire": "My listings"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "link": "Enter a full link, starting with https://",
+    "applied": "You have already applied for this one.",
+    "number": "Enter a whole number.",
+    "pay": "Between 10 and 400.",
+    "payOrder": "The top is below the bottom.",
+    "payWide": "That’s too wide to mean anything. The top can be half as much again, at most.",
+    "hours": "Between 4 and 48.",
+    "tooMany": "Twenty listings is the most one person can have here."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "jobs": "Jobs",
+    "applications": "My applications",
+    "hire": "Hiring"
+  },
+  "home": {
+    "title": "How much does it pay? Start there.",
+    "text": "Every job here opens with the number. No “competitive”, no “depends”. Move the handle to what you need and see what’s left."
+  },
+  "field": {
+    "build": "Software",
+    "design": "Design",
+    "care": "Care",
+    "kitchen": "Kitchens",
+    "numbers": "Finance",
+    "outside": "Outdoors"
+  },
+  "place": {
+    "office": "On site",
+    "mixed": "Mixed",
+    "remote": "Remote"
+  },
+  "board": {
+    "least": "The least you would take",
+    "leastText": "At least",
+    "aYear": "a year",
+    "count": "No jobs | One job | {count} jobs",
+    "search": "Job, company or city",
+    "yours": "Your listing",
+    "none": "Nothing pays that, here, today",
+    "noneText": "Move the handle down a little, or drop a filter.",
+    "clear": "Show everything"
+  },
+  "job": {
+    "where": "Where",
+    "hours": "Hours",
+    "hoursText": "None | 1 a week | {count} a week",
+    "hourly": "An hour",
+    "posted": "Listed",
+    "duties": "What you’ll do",
+    "compare": "Next to other jobs in {field}",
+    "save": "Save",
+    "saved": "Saved",
+    "yours": "This is your own listing.",
+    "toDesk": "See who has written"
+  },
+  "apply": {
+    "title": "Apply",
+    "note": "Why you?",
+    "noteHint": "A few honest lines beat a letter.",
+    "link": "A link to your work",
+    "linkHint": "Optional: a site, a profile, a photo of a loaf.",
+    "submit": "Send it",
+    "done": "Sent. Good luck.",
+    "sent": "You applied on {date}."
+  },
+  "applications": {
+    "title": "My applications",
+    "none": "You haven’t applied for anything yet.",
+    "empty": "Nothing sent yet",
+    "emptyText": "What you apply for and what you save will be here.",
+    "look": "Look at the jobs",
+    "saved": "Saved for later",
+    "withdraw": "Withdraw",
+    "withdrawOne": "Withdraw from {title}",
+    "gone": "Withdrawn."
+  },
+  "sent": {
+    "new": "Sent",
+    "talking": "They want to talk",
+    "offer": "An offer",
+    "no": "Not this time"
+  },
+  "status": {
+    "new": "New",
+    "talking": "Talking",
+    "offer": "Offer",
+    "no": "No"
+  },
+  "hire": {
+    "heading": "You’ll have to say the number out loud",
+    "text": "That’s the whole trick. People who know what a job pays, and write anyway, really want it.",
+    "post": "List a job",
+    "demo": "Look around a sample desk",
+    "desk": "My listings",
+    "people": "Nobody yet | One person | {count} people",
+    "waiting": "All answered | One waiting | {count} waiting",
+    "sample": "This is a sample board: your listings are seen by you only.",
+    "rules": {
+      "number": {
+        "title": "A number, always",
+        "text": "The form won’t let you through without one."
+      },
+      "range": {
+        "title": "An honest range",
+        "text": "The top can be half as much again as the bottom, and no more. “20 to 90” is not a range."
+      },
+      "answer": {
+        "title": "An answer",
+        "text": "Everyone who writes gets one. A no is fine; silence isn’t."
+      }
+    },
+    "payFirst": "First, the money",
+    "payFrom": "From, in thousands",
+    "payTo": "To, in thousands",
+    "payHint": "Dollars a year, before tax",
+    "payWide": "At most half as much again",
+    "hours": "Hours a week",
+    "title": "Job title",
+    "company": "Company",
+    "city": "City",
+    "place": "Where people work",
+    "field": "Kind of work",
+    "about": "What is it really like?",
+    "aboutHint": "The good part and the hard part.",
+    "submit": "Put it on the board",
+    "statusOf": "Where {name} stands",
+    "work": "Their work",
+    "nobody": "Nobody has written yet",
+    "nobodyText": "They will. You said the number.",
+    "takeDown": "Take it down",
+    "takeDownTitle": "Take this listing down?",
+    "takeDownText": "The people who wrote go with it.",
+    "takeDownYes": "Take it down"
+  },
+  "footer": {
+    "last": "No number, no listing.",
+    "sample": "A sample board: the companies and jobs are invented."
+  }
+}
